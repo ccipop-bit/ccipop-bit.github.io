@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>이광욱 포트폴리오</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      color: #0f172a;
+      background: #0f172a;
+      font-family: "Apple SD Gothic Neo", "Segoe UI", sans-serif;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #1f2937 0%, #0f172a 45%, #0b1220 100%);
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+
+    .container {
+      width: min(1100px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 40px 0 60px;
+    }
+
+    .hero {
+      background: rgba(15, 23, 42, 0.88);
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      border-radius: 24px;
+      padding: 36px 40px;
+      box-shadow: 0 28px 80px rgba(15, 23, 42, 0.25);
+      margin-bottom: 32px;
+      backdrop-filter: blur(12px);
+    }
+
+    .hero-title {
+      margin: 0;
+      font-size: clamp(2.8rem, 4vw, 4.4rem);
+      letter-spacing: -0.05em;
+      color: #f8fafc;
+    }
+
+    .hero-subtitle {
+      margin: 16px 0 0;
+      font-size: 1.05rem;
+      color: #cbd5e1;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+      font-size: 0.98rem;
+      color: #94a3b8;
+    }
+
+    .meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.1);
+      border: 1px solid rgba(148, 163, 184, 0.12);
+    }
+
+    .card {
+      background: rgba(15, 23, 42, 0.92);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      border-radius: 24px;
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.22);
+      padding: 32px;
+      margin-bottom: 24px;
+    }
+
+    .section-title {
+      margin: 0 0 18px;
+      font-size: 1.2rem;
+      color: #f8fafc;
+      position: relative;
+      padding-bottom: 8px;
+    }
+
+    .section-title::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 56px;
+      height: 3px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #60a5fa 0%, #2563eb 100%);
+    }
+
+    .info-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 14px;
+    }
+
+    .info-list li {
+      font-size: 1rem;
+      line-height: 1.8;
+    }
+
+    .info-label {
+      display: inline-block;
+      min-width: 86px;
+      font-weight: 700;
+      color: #e2e8f0;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #2563eb 0%, #38bdf8 100%);
+      color: #ffffff;
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-right: 10px;
+    }
+
+    .project-summary {
+      margin-top: 18px;
+      color: #cbd5e1;
+      font-size: 1rem;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 36px;
+      color: #94a3b8;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 640px) {
+      .hero,
+      .card {
+        padding: 24px;
+      }
+
+      .hero-meta {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <h1 class="hero-title">이광욱</h1>
+      <p class="hero-subtitle">GMTCK | GM SFI FA Execution team</p>
+      <div class="hero-meta">
+        <span class="meta-item">AI 기반 모니터링 전문가</span>
+        <span class="meta-item">AI Scale NHTSA Monitoring tool 개발</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">소개</h2>
+      <p>안녕하세요. 저는 GMTCK에서 GM SFI FA Execution team 소속으로 일하고 있는 이광욱입니다. 데이터와 AI를 활용해 고품질의 모니터링 솔루션을 설계하고 실행하며, 안전성과 효율성을 동시에 개선하는 데 집중하고 있습니다.</p>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">경력</h2>
+      <ul class="info-list">
+        <li><span class="info-label">회사</span>GMTCK</li>
+        <li><span class="info-label">소속</span>GM SFI FA Execution team</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">프로젝트 이력</h2>
+      <ul class="info-list">
+        <li>
+          <span class="badge">AI Scale</span>
+          NHTSA Monitoring tool 개발
+        </li>
+      </ul>
+      <p>해당 프로젝트에서는 AI 기반 모니터링 시스템 설계와 구현을 통해 NHTSA 요구사항을 충족하는 도구를 개발했습니다.</p>
+    </section>
+
+    <footer>
+      <p>포트폴리오 페이지</p>
+    </footer>
+  </div>
+</body>
+</html>
